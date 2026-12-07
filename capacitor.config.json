@@ -1,0 +1,9 @@
+{
+  "appId": "com.tkd.remote",
+  "appName": "TKD Remote",
+  "webDir": "www",
+  "server": {
+    "cleartext": true,
+    "androidScheme": "http"
+  }
+}

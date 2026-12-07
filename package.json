@@ -1,0 +1,16 @@
+{
+  "name": "tkd-remote",
+  "version": "2.0.0",
+  "description": "Manette mobile Android PS5 (code 8 chiffres)",
+  "scripts": {
+    "cap:sync": "npx cap sync",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
